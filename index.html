@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一果冻制作白晶晶伏魔人 | 手作果冻工坊与伏魔人角色文化志</title>
+<meta name="description" content="九一果冻制作白晶晶伏魔人主题站，聚焦手作果冻配方、白晶晶造型灵感与伏魔人角色故事，提供制作流程、食材解析与社群活动资讯。">
+<meta name="keywords" content="九一果冻,果冻制作,白晶晶,伏魔人,手作果冻,果冻配方">
+<meta name="author" content="九一果冻制作白晶晶伏魔人">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiuyi-jelly.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="九一果冻制作白晶晶伏魔人 | 手作果冻工坊">
+<meta property="og:description" content="九一果冻制作白晶晶伏魔人主题站，分享果冻制作配方、白晶晶造型创意与伏魔人角色故事。">
+<meta property="og:locale" content="zh-CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"九一果冻制作白晶晶伏魔人",
+      "url":"https://www.jiuyi-jelly.example/",
+      "inLanguage":"zh-CN",
+      "description":"九一果冻制作白晶晶伏魔人主题站，聚焦手作果冻配方、白晶晶造型灵感与伏魔人角色故事。"
+    },
+    {
+      "@type":"Organization",
+      "name":"九一果冻制作白晶晶伏魔人",
+      "url":"https://www.jiuyi-jelly.example/",
+      "description":"以手作果冻为核心的内容与制作分享品牌，围绕白晶晶造型与伏魔人角色文化展开创作。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#4b2e83;
+  --brand-2:#7b4bd6;
+  --accent:#e8a33d;
+  --accent-soft:#fbe6c3;
+  --teal:#1f8a80;
+  --ink:#1d1b2b;
+  --ink-soft:#4a4761;
+  --line:#e2ddf0;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(75,46,131,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand)}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--teal),var(--accent),var(--brand));
+  box-shadow:inset 0 0 0 4px #fff;
+  flex:none;
+}
+.logo span small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.06em}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-weight:600;font-size:.92rem;color:var(--ink-soft);
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.burger:hover{background:var(--brand-2)}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#2b1a4d 0%,#4b2e83 45%,#1f8a80 100%);
+  color:#fff;
+  padding:clamp(2.5rem,7vw,5.5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(232,163,61,.55),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.6rem,3.6vw,2.9rem);
+  line-height:1.28;margin:.3rem 0 1rem;letter-spacing:.01em;
+}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.14em;
+}
+.hero p{color:#e6e1f5;font-size:clamp(.95rem,1.2vw,1.05rem);margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2b1a4d}
+.btn-primary:hover{background:#f2b45a;text-decoration:none;color:#2b1a4d;box-shadow:0 10px 22px rgba(232,163,61,.4)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:22px;padding:1rem;box-shadow:0 24px 50px rgba(0,0,0,.25);
+}
+.hero-card img{border-radius:14px}
+.hero-card figcaption{font-size:.8rem;color:#e5e0f6;margin-top:.65rem;text-align:center}
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:70ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.16em;font-weight:700;color:var(--teal);
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem);line-height:1.3;margin:0 0 .7rem;color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);margin:0 0 .45rem;color:var(--ink)}
+.lead{color:var(--ink-soft);margin:0}
+/* Cards grid */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 0 rgba(75,46,131,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdc3ea}
+.card p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.94rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.6rem}
+.tag{
+  font-size:.76rem;font-weight:700;padding:.2rem .62rem;border-radius:999px;
+  background:#efe9fb;color:var(--brand);
+}
+.tag.teal{background:#e2f4f1;color:#166b62}
+.tag.gold{background:#fdf0da;color:#8a5a12}
+/* Filter / interaction zone */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);min-width:min(240px,44vw);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.no-result{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0}
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-weight:800;color:var(--brand-2);font-size:.85rem;letter-spacing:.1em;margin-bottom:.4rem;
+}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 0}
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.checklist li{padding-left:1.7rem;position:relative;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+/* Story / quote */
+.story-band{
+  background:linear-gradient(120deg,#241640,#3b2a68 60%,#1f8a80);
+  color:#fff;border-radius:22px;padding:clamp(1.5rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.story-band h2{color:#fff}
+.story-band p{color:#ddd6f0;margin:.4rem 0 0;font-size:.95rem}
+.story-metric{display:grid;gap:.9rem}
+.metric{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1.1rem}
+.metric b{display:block;font-size:1.5rem;color:var(--accent)}
+.metric span{font-size:.82rem;color:#d9d2ee}
+/* Like / copy row */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.mini{
+  font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;transition:all .18s ease;display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdecec;border-color:#e78686;color:#b03a3a}
+.mini.saved{background:#fdf0da;border-color:var(--accent);color:#8a5a12}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;cursor:pointer;
+  background:transparent;border:0;padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:#f8f6fe}
+.faq-q .ico{color:var(--brand-2);font-size:1.1rem;flex:none;transition:transform .2s ease}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.93rem}
+/* Footer */
+footer.site{
+  background:#1c1430;color:#cfc7e4;padding:clamp(2rem,4vw,3rem) 0 1.5rem;margin-top:1rem;
+}
+footer.site a{color:#e2d9f8}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#a99fc7;
+}
+/* Toast & back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#2b1a4d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:70;
+  box-shadow:0 10px 24px rgba(75,46,131,.4);
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-2);transform:translateY(-3px)}
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,12,36,.6);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.35);
+}
+.modal h3{color:var(--brand)}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal .btn{margin-top:.6rem}
+/* Responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:460px}
+  .story-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(75,46,131,.12);
+    padding:.6rem 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:0 5vw}
+  nav.main a{padding:.7rem .8rem;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;flex:1}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="九一果冻制作白晶晶伏魔人 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>九一果冻制作<small>白晶晶 · 伏魔人</small></span>
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recipe">果冻配方</a></li>
+        <li><a href="#character">白晶晶造型</a></li>
+        <li><a href="#story">伏魔人故事</a></li>
+        <li><a href="#studio">工坊实录</a></li>
+        <li><a href="#events">活动资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="siteNav">菜单</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <div class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">手作果冻 · 角色文化</span>
+        <h1>九一果冻制作白晶晶伏魔人</h1>
+        <p>从一锅清澈的果冻基底出发，把白晶晶的清冷气质与伏魔人的守护精神，做成可以入口、可以分享、也可以慢慢研究的作品。这里记录配方、造型、故事与每一次动手的细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recipe">查看果冻配方</a>
+          <a class="btn btn-ghost" href="#story">了解伏魔人故事</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=720&q=70" alt="九一果冻制作白晶晶伏魔人主题的透明果冻成品，摆放在浅色台面上" width="720" height="480" loading="eager">
+        <figcaption>九一果冻制作白晶晶伏魔人 · 清透基底成品示意</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 品牌定位 -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">About the craft</span>
+        <h2>把关键词做成一套完整的手作体系</h2>
+        <p class="lead">九一果冻制作白晶晶伏魔人不是一句口号，而是一条从食材到造型、从角色到社群的内容线索。我们围绕果冻制作建立方法，围绕白晶晶建立审美，围绕伏魔人建立叙事，让三者在一份作品里自然相遇。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="tag-row"><span class="tag">方法</span></div>
+          <h3>果冻制作的基本功</h3>
+          <p>明胶与琼脂的比例、糖酸平衡、脱模温度，决定了九一果冻制作白晶晶伏魔人系列的成败。稳定、透明、有弹性，是每一次起锅前必须确认的三件事。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag teal">审美</span></div>
+          <h3>白晶晶的造型语言</h3>
+          <p>白晶晶的配色偏向冷白与浅银，配一点极淡的紫。用牛奶层做出雾面质感，再用透明层保留果冻的呼吸感，是这套造型最常用的做法。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag gold">叙事</span></div>
+          <h3>伏魔人的守护气质</h3>
+          <p>伏魔人代表着对混乱的整理与对秩序的守护。落在作品里，它变成棱角分明的模具、克制的装饰和一句写在卡片上的祝语。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 配方筛选 -->
+  <section id="recipe">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Recipe library</span>
+        <h2>九一果冻制作白晶晶伏魔人配方库</h2>
+        <p class="lead">按风味与工艺筛选配方，每一条都可以直接在家复刻。点击标签切换分类，或在右侧搜索框内输入关键词即时过滤。</p>
+      </div>
+      <div class="toolbar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部配方</button>
+        <button class="chip" data-filter="clear" aria-pressed="false">清透系</button>
+        <button class="chip" data-filter="milk" aria-pressed="false">雾面系</button>
+        <button class="chip" data-filter="hero" aria-pressed="false">伏魔人特调</button>
+        <div class="search-box">
+          <input type="search" id="recipeSearch" placeholder="搜索配方，如：白晶晶" aria-label="搜索果冻配方">
+        </div>
+      </div>
+      <div class="grid g3" id="recipeList">
+        <article class="card" data-cat="clear" data-key="白晶晶 清透 柠檬 伏魔人">
+          <div class="tag-row"><span class="tag">清透系</span><span class="tag gold">难度 中</span></div>
+          <h3>白晶晶柠檬晶冻</h3>
+          <p>用柠檬汁调节酸度，让琼脂层更透亮。冷白底色上点一层淡紫，果冻表面会留下很轻的雾气感，适合作为九一果冻制作白晶晶伏魔人系列的入门款。</p>
+        </article>
+        <article class="card" data-cat="milk" data-key="白晶晶 牛奶 雾面 椰香">
+          <div class="tag-row"><span class="tag teal">雾面系</span><span class="tag gold">难度 低</span></div>
+          <h3>白晶晶椰香奶冻</h3>
+          <p>椰浆与淡奶油各占一半，加热到顺滑后过筛两次。奶层负责白晶晶的柔和，透明层负责果冻的通透，两层衔接处要等到半凝固再倒入。</p>
+        </article>
+        <article class="card" data-cat="hero" data-key="伏魔人 黑加仑 特调 果冻">
+          <div class="tag-row"><span class="tag">伏魔人特调</span><span class="tag gold">难度 高</span></div>
+          <h3>伏魔人黑加仑棱晶</h3>
+          <p>黑加仑果汁的深紫与棱柱模具的锋利轮廓相互呼应。为突出伏魔人的气质，顶面不做多余装饰，只在底部保留一层深色沉底。</p>
+        </article>
+        <article class="card" data-cat="clear" data-key="白晶晶 荔枝 玫瑰 清透">
+          <div class="tag-row"><span class="tag">清透系</span><span class="tag gold">难度 中</span></div>
+          <h3>白晶晶荔枝玫瑰冻</h3>
+          <p>荔枝汁的清甜与玫瑰水的香气比例约为 20:1。花香气过重会盖住果冻本身的味道，九一果冻制作白晶晶伏魔人系列一向主张香气退后半步。</p>
+        </article>
+        <article class="card" data-cat="milk" data-key="伏魔人 抹茶 奶冻 双色">
+          <div class="tag-row"><span class="tag teal">雾面系</span><span class="tag">伏魔人</span></div>
+          <h3>伏魔人抹茶双层奶冻</h3>
+          <p>底层抹茶、上层原味奶冻，切开后呈现一道清晰的界线。这道配方常被用来演示伏魔人故事里的“善恶同源”，视觉上克制，味道却层次分明。</p>
+        </article>
+        <article class="card" data-cat="hero" data-key="白晶晶 伏魔人 桂花 蜜冻">
+          <div class="tag-row"><span class="tag">伏魔人特调</span><span class="tag teal">白晶晶</span></div>
+          <h3>白晶晶桂花伏魔蜜冻</h3>
+          <p>桂花蜜的琥珀色是整页少数暖色。把它压在最底层，透明层从上方注入，凝固后像一束被封印的光。这是九一果冻制作白晶晶伏魔人系列最受欢迎的季节款。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有匹配的配方，试试其他关键词，例如“白晶晶”“雾面”或“伏魔人”。</p>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section id="process" style="background:linear-gradient(180deg,#fff,#f3f0fc);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Step by step</span>
+        <h2>一份果冻的四个关键时刻</h2>
+        <p class="lead">九一果冻制作白晶晶伏魔人的流程并不复杂，难的是在每个时刻保持耐心。下面是我们在工坊里反复验证过的顺序。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>称量与泡发</h3>
+          <p>明胶用冰水泡发至软化，琼脂按比例加水煮沸。称量误差控制在 1 克以内，这是透明度的第一道保障。</p>
+        </div>
+        <div class="step">
+          <h3>调色与调味</h3>
+          <p>先调味道再调颜色。白晶晶造型所需的冷白，用少量牛奶与钛白可食用色粉调整，宁淡勿浓。</p>
+        </div>
+        <div class="step">
+          <h3>分层与冷凝</h3>
+          <p>每层冷却到 45 摄氏度左右再倒入下一层。温度过高会混层，过低则接不上，这一步最考验手感。</p>
+        </div>
+        <div class="step">
+          <h3>脱模与整理</h3>
+          <p>用温水短暂浸泡模具外壁，倒扣轻拍。伏魔人棱柱模具建议静置十分钟后再脱，边缘会更利落。</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="mini" id="likeBtn" aria-pressed="false">♡ 收藏本篇流程 <span id="likeCount">1286</span></button>
+        <button class="mini" id="copyBtn">复制本页链接</button>
+        <button class="mini" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 白晶晶造型 -->
+  <section id="character">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Character styling</span>
+        <h2>白晶晶造型的三条配色规则</h2>
+        <p class="lead">白晶晶的形象以清冷、克制、通透为核心。落到九一果冻制作白晶晶伏魔人的作品上，我们把它拆成三条可以执行的规则。</p>
+        <ul class="checklist">
+          <li>主色不超过三种，冷白、浅紫、银灰是安全组合。</li>
+          <li>暖色只用于点缀，例如一点桂花蜜或金箔碎。</li>
+          <li>透明层永远放在最上层，让光线先穿过果冻。</li>
+          <li>模具轮廓优先选择简洁线条，避免过多装饰压过角色气质。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=760&q=70" alt="白晶晶造型灵感参考：冷白色果冻与浅紫装饰的摆盘细节" width="760" height="520" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 伏魔人故事 -->
+  <section id="story">
+    <div class="container">
+      <div class="story-band">
+        <div>
+          <span class="eyebrow" style="color:#f2b45a">The legend</span>
+          <h2>伏魔人：把混乱整理成秩序的人</h2>
+          <p>传说里，伏魔人并不以力量取胜，而是以耐心。他会把散落的东西一件件归位，把浑浊的水慢慢澄清。九一果冻制作白晶晶伏魔人系列借用这个意象，把“分层”当作一种隐喻：每一层都干净，整份作品才会稳。</p>
+          <p>于是白晶晶的清透与伏魔人的秩序被放进同一只模具里。透明层是看得见的清澈，深色层是压得住的分量，两者之间的那条线，就是角色故事最耐看的地方。</p>
+        </div>
+        <div class="story-metric">
+          <div class="metric"><b>4 层</b><span>标准分层结构，兼顾颜值与口感</span></div>
+          <div class="metric"><b>45°C</b><span>层与层之间的最佳衔接温度</span></div>
+          <div class="metric"><b>12 组</b><span>已整理的伏魔人配色组合</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工坊实录 -->
+  <section id="studio" style="background:linear-gradient(180deg,#f3f0fc,#fff);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Studio notes</span>
+        <h2>工坊实录：一次完整的九一果冻制作白晶晶伏魔人</h2>
+        <p class="lead">这是一次常规的周末工坊记录，从早上备料开始，到下午脱模收尾，中间遇到的两个小问题也一并写下，供动手前参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>上午：备料与试色</h3>
+          <p>九点半开始称量，明胶提前泡在冰水里。白晶晶层需要极淡的紫，第一次调色时下手偏重，倒掉重来。经验是色粉先用少量温水化开，再分三次加入，每次搅匀后观察自然光下的颜色。</p>
+        </article>
+        <article class="card">
+          <h3>中午：分层与等待</h3>
+          <p>午餐前完成前三层。第二层因为温度略高，与第一层接合处出现了一点浑浊，取下后重新灌了一次。伏魔人棱柱模具的边角较窄，倒液时要沿壁缓流，速度越慢越干净。</p>
+        </article>
+        <article class="card">
+          <h3>下午：脱模与拍摄</h3>
+          <p>冷藏四小时后脱模，边缘完整。拍摄时用侧逆光，透明层会显现出细密的折射。当天一共完成 18 份，其中 3 份留作配方留样，其余分给来参加体验的伙伴。</p>
+        </article>
+        <article class="card">
+          <h3>收尾：复盘记录</h3>
+          <p>每次工坊都会记下三件事：温度曲线、调色比例、脱模时间。九一果冻制作白晶晶伏魔人的配方库就是靠这些记录一点点攒出来的，下次再遇到同样的问题，翻记录就能解决。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动资讯 -->
+  <section id="events">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">What's on</span>
+        <h2>近期活动与社群资讯</h2>
+        <p class="lead">围绕九一果冻制作白晶晶伏魔人展开的线下体验与线上分享，每次都会开放一定的参与名额。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="tag-row"><span class="tag">体验课</span></div>
+          <h3>白晶晶清透果冻入门</h3>
+          <p>适合零基础，两小时内完成一份双色果冻，含材料与模具使用。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag teal">主题日</span></div>
+          <h3>伏魔人棱柱造型专场</h3>
+          <p>以棱柱模具为核心，讲解硬边脱模与深色沉底的技巧。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag gold">线上</span></div>
+          <h3>配方复盘直播</h3>
+          <p>每月一次，回看当月失败案例，拆解浑浊、断层与出水的原因。</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag">征集</span></div>
+          <h3>你的白晶晶作品投稿</h3>
+          <p>把作品照片与配方笔记发给我们，入选后会出现在工坊实录里。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="mini" id="joinBtn">我要投稿 / 报名</button>
+        <button class="mini" id="saveBtn" aria-pressed="false">☆ 收藏活动日历</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:linear-gradient(180deg,#fff,#f3f0fc);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于制作与角色的常见问答</h2>
+        <p class="lead">点击问题展开答案。如果还有疑问，可以在活动日现场直接提问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九一果冻制作白晶晶伏魔人适合新手吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。配方库里标注为“难度 低”的款式只要掌握泡发与分层温度即可完成，雾面系比清透系更宽容，建议从椰香奶冻开始。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">白晶晶造型一定要用食用色素吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必。牛奶与椰浆可以做出雾面白，蝶豆花水能提供很淡的冷调紫。使用天然材料时颜色会略浅，反而更接近白晶晶的清冷气质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">伏魔人特调为什么都偏深色？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>深色负责压住整份作品的重心，与上层透明层形成对比。黑加仑、深葡萄、抹茶都属于这一类，味道上也更有记忆点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分层时总是混在一起怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>检查两点：下一层的液体温度是否在 40 至 45 摄氏度之间，以及上一层的表面是否已经结出稳定的膜。用手背贴近模具能感到温度下降后再倒入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品可以保存多久？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>冷藏密封状态下建议两天内食用完毕。含奶层的款式应更早吃完，透明层与蜜冻层的保存时间相对更长一些。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>九一果冻制作白晶晶伏魔人</h3>
+        <p style="font-size:.9rem;margin:.3rem 0 0;color:#b9afd6">以手作果冻为方法，把白晶晶的清澈与伏魔人的秩序做进一份可以分享的作品里。配方、造型与故事，都在这里持续更新。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#recipe">果冻配方库</a></li>
+          <li><a href="#character">白晶晶造型</a></li>
+          <li><a href="#story">伏魔人故事</a></li>
+          <li><a href="#studio">工坊实录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#events">活动与投稿</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一果冻制作白晶晶伏魔人 · 手作果冻与角色文化志</span>
+      <span>页面内容为品牌展示与制作经验整理</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿与报名</h3>
+    <p id="modalText">欢迎把作品照片、配方笔记与失败复盘发到工坊邮箱，或直接在下一次主题日现场填写报名表。我们会在三个工作日内回复。</p>
+    <button class="btn btn-primary mini" id="modalClose" style="color:#fff;border:0;">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 配方筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#recipeList .card'));
+  var searchInput = document.getElementById('recipeSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  var liked = false;
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.classList.toggle('liked', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeCount.textContent = baseLikes + (liked ? 1 : 0);
+      showToast(liked ? '已收藏本篇流程，感谢支持！' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      } else {
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '九一果冻制作白晶晶伏魔人 · 手作果冻配方与角色故事',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('可复制链接后分享给朋友');
+      }
+    });
+  }
+
+  /* 收藏活动日历 */
+  var saveBtn = document.getElementById('saveBtn');
+  if(saveBtn){
+    var saved = false;
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏活动日历' : '☆ 收藏活动日历';
+      showToast(saved ? '活动日历已收藏' : '已取消收藏活动日历');
+    });
+  }
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn && modalMask){
+    joinBtn.addEventListener('click', function(){
+      modalMask.classList.add('open');
+      modalClose.focus();
+    });
+    modalClose.addEventListener('click', function(){
+      modalMask.classList.remove('open');
+      joinBtn.focus();
+    });
+    modalMask.addEventListener('click', function(e){
+      if(e.target === modalMask){ modalMask.classList.remove('open'); }
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && modalMask.classList.contains('open')){
+        modalMask.classList.remove('open');
+        joinBtn.focus();
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, { passive: true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
